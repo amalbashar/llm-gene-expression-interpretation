@@ -253,6 +253,6 @@ GO and KEGG remain necessary for database-grounded and statistically supported e
 
 **License.** See [`LICENSE`](LICENSE).
 
-**Citation.** If you use this code or data, please cite the accompanying manuscript. The full citation will be added here after publication.
+**Citation.** If you use this code or data, please cite the archived Zenodo version using the DOI provided above and cite the accompanying manuscript when available.
 
 **Disclaimer.** This project is intended for academic and exploratory research. LLM-generated outputs are not clinical recommendations and must not be used as diagnostic or therapeutic evidence.
