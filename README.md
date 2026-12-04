@@ -42,8 +42,8 @@ Files named `VALIDATION` in this repository correspond to **GSE50114** in the ma
 
 Differential expression (normal mucosa vs adenoma) was computed with GEO2R (limma). For GO/KEGG enrichment and LLM annotation, genes were first filtered to:
 
-* **Up-regulated:** log2FC ≥ 1 and p < 0.05
-* **Down-regulated:** log2FC ≤ −1 and p < 0.05
+* **Up-regulated:** log2FC ≥ 1 and Benjamini–Hochberg-adjusted p < 0.05
+* **Down-regulated:** log2FC ≤ −1 and Benjamini–Hochberg-adjusted p < 0.05
 
 The **50 genes in each direction with the smallest p-values** were then selected (100 genes per dataset). The same rule was applied to both datasets, and GO/KEGG enrichment and the LLM received exactly the same genes.
 
