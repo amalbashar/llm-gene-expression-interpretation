@@ -1,5 +1,7 @@
 # Functional Interpretation of Differentially Expressed Genes using Large Language Models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833028.svg)](https://doi.org/10.5281/zenodo.24833028)
+
 Code and data accompanying the manuscript:
 
 > **Evaluation of Large Language Models for Functional Interpretation of Differentially Expressed Genes**
@@ -70,6 +72,17 @@ The exact prompt templates, model identifiers, decoding parameters, retry rules,
 For this reason, the outputs of all four runs reported in the manuscript (2 datasets × 2 models) are provided as **PDF copies of the executed notebooks** in `notebooks/`. These PDFs are the record of the reported results.
 
 The same notebook code is used for every run; only the input files and the model name change. To apply the workflow to new data, set the model name and API endpoint in the notebook to a model that is currently available. The evaluation steps (hallucination check, GO/KEGG comparison, Jaccard-type overlap) then run on the new model outputs; results from a different model or provider are not expected to match the reported values.
+
+### Long-term archiving and DOI
+
+To support long-term preservation and reproducibility, a version of this GitHub repository has been archived in Zenodo.
+
+The archived version corresponds to the research code and supporting materials provided in this repository at the time of release. It is assigned a permanent Digital Object Identifier (DOI), which allows researchers to access and cite this specific archived version independently of subsequent updates to the GitHub repository.
+
+- **GitHub Repository:** https://github.com/amalbashar/llm-gene-expression-interpretation
+- **Zenodo Archived Version (DOI):** https://doi.org/10.5281/zenodo.24833028
+
+Future updates to the GitHub repository may be archived as separate Zenodo versions, preserving the record of previous releases.
 
 ## Repository structure
 
