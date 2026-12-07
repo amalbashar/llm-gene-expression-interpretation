@@ -4,7 +4,7 @@
 
 Code and data accompanying the manuscript:
 
-> **Evaluation of Large Language Models for Functional Interpretation of Differentially Expressed Genes**
+> **Functional Interpretation of Differentially Expressed Genes using Large Language Models**
 
 This repository contains the notebooks, input gene lists, GO/KEGG enrichment files, figures and supplementary files used to evaluate large language models (LLMs) as an interpretive layer for colorectal adenoma differential gene-expression signatures, benchmarked against GO Biological Process and KEGG pathway enrichment.
 
