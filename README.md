@@ -1,6 +1,6 @@
 # Functional Interpretation of Differentially Expressed Genes using Large Language Models
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833028.svg)](https://doi.org/10.5281/zenodo.24833028)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24833027.svg)](https://doi.org/10.5281/zenodo.24833027)
 
 Code and data accompanying the manuscript:
 
